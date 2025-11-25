@@ -1,0 +1,242 @@
+/* ================================
+   CENTER POPUP + ANIMATED UI
+================================ */
+
+/* FULL SCREEN WRAPPER */
+.app-container {
+  width: 100%;
+  min-height: 100vh;
+  background: #0d0d0f;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;      /* Center horizontally */
+  padding-top: 35px;
+  animation: scaleIn 0.55s ease-out;
+}
+
+/* Smooth Popup Animation */
+@keyframes scaleIn {
+  from { opacity: 0; transform: scale(0.94); }
+  to   { opacity: 1; transform: scale(1); }
+}
+
+/* Max width for center layout */
+.app-container > * {
+  max-width: 720px;
+  width: 100%;
+}
+
+/* ENTRY FLASH LINE */
+.entry-flash {
+  width: 100%;
+  height: 5px;
+  background: linear-gradient(90deg, #ff0040, #ff7b00, #ffee00);
+  animation: slideIn 1.4s ease;
+}
+
+@keyframes slideIn {
+  from { transform: translateX(-100%); }
+  to   { transform: translateX(0); }
+}
+
+/* GLOW TITLE */
+.glow-title {
+  font-size: 40px;
+  font-weight: 800;
+  text-align: center;
+  background: linear-gradient(90deg, #ff0040, #ff7b00);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: glowPulse 3s infinite;
+}
+
+@keyframes glowPulse {
+  0% { text-shadow: 0 0 12px #ff0040aa; }
+  50% { text-shadow: 0 0 28px #ff7b00cc; }
+  100% { text-shadow: 0 0 12px #ff0040aa; }
+}
+
+.subtitle {
+  text-align: center;
+  opacity: 0.7;
+  margin-bottom: 25px;
+}
+
+/* SEARCH BOX */
+.search-box {
+  display: flex;
+  gap: 12px;
+}
+
+.search-box input {
+  flex: 1;
+  padding: 12px;
+  background: #1a1a1d;
+  border: 1px solid #333;
+  border-radius: 8px;
+  color: white;
+}
+
+.search-box button {
+  padding: 12px 18px;
+  background: #ff0040;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  color: white;
+  font-weight: bold;
+  transition: 0.25s;
+}
+
+.search-box button:hover {
+  transform: scale(1.05);
+  background: #ff2058;
+}
+
+/* LOADER */
+.spinner {
+  width: 28px;
+  height: 28px;
+  border: 4px solid #444;
+  border-top-color: #ff0040;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* TABS */
+.tabs {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.tabs button {
+  padding: 10px 18px;
+  background: #1b1b1d;
+  color: white;
+  border-radius: 8px;
+  border: 1px solid #333;
+  cursor: pointer;
+}
+
+.tabs button.active {
+  background: #ff0040;
+}
+
+/* RESPONSIVE GRID */
+.results-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 20px;
+  padding-bottom: 60px;
+}
+
+/* YOUTUBE CARD */
+.yt-card {
+  background: #141417;
+  padding: 15px;
+  border-radius: 12px;
+  border: 1px solid #2a2a2d;
+  transition: 0.3s;
+}
+
+.yt-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 0 22px #ff004044;
+}
+
+.yt-card img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.yt-card a {
+  display: inline-block;
+  margin-top: 10px;
+  color: #ff4f4f;
+  font-weight: bold;
+}
+
+.reddit-card {
+  display: block;
+  background: #141417;
+  padding: 16px;
+  border-radius: 12px;
+  border: 1px solid #2a2a2d;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.reddit-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 20px #ff450055;
+}
+
+/* Make sure text never blocks click */
+.reddit-card * {
+  pointer-events: none;
+}
+
+.reddit-card .reddit-footer,
+.reddit-card .reddit-header,
+.reddit-card .reddit-body {
+  pointer-events: none;
+}
+
+.reddit-link-text {
+  color: #ff784e;
+  font-weight: 600;
+}
+
+
+/* AI BOX */
+.ai-box {
+  background: #141417;
+  padding: 20px;
+  border-radius: 14px;
+  border: 1px solid #2a2a2d;
+}
+
+/* ANIMATIONS */
+.fade-in { animation: fadeIn 0.5s ease; }
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.fade-up { animation: fadeUp 0.5s ease; }
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(14px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.app-container {
+  width: 100%;
+  max-width: 750px;   /* Center box width */
+  margin: 0 auto;     /* Centers horizontally */
+}
+/* ONE PIECE WANTED POSTER LOADER */
+.wanted-loader {
+  width: 220px;
+  height: 300px;
+  margin: 25px auto;
+  background-image: url("https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3Ym5pODM4Yzh2enM3MHhwN2pqcmx6MTJqcmQwNTF5cTBhZTE1em9wYiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/SJXzadwbexJEAZ9S1B/giphy.gif");
+  background-size: cover;
+  background-position: center;
+  border-radius: 12px;
+  border: 3px solid #c59b12;
+  box-shadow: 0 0 25px #c59b12aa;
+  animation: wantedPop 0.6s ease-out;
+}
+
+
+@keyframes wantedPop {
+  0% { opacity: 0; transform: scale(0.7); }
+  60% { opacity: 1; transform: scale(1.08); }
+  100% { transform: scale(1); }
+}

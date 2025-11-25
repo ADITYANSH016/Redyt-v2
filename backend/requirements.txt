@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+praw
+google-generativeai
+google-api-python-client
+python-dotenv
+sentence-transformers
+numpy
+scikit-learn
+sqlite-utils
+transformers
+torch

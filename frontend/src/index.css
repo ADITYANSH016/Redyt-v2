@@ -1,0 +1,17 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Fullscreen body */
+body, html, #root {
+  width: 100%;
+  height: 100%;
+  background: #0d0d0f !important;
+  display: flex;
+  justify-content: center;     /* Center the whole app */
+  align-items: flex-start;     /* Push slightly up */
+  padding-top: 20px;
+}
